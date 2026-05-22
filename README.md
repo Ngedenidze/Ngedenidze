@@ -2,7 +2,7 @@
 
 I build operational software systems across backend, frontend, and data infrastructure, with a focus on performance, reliability, and real-world execution.
 
-As a founding engineer, I’ve taken products from zero to production, from scaling Fixify’s marketplace to building early-stage systems at Synapse Studio. My work centers on designing systems that hold under growth, spanning backend architecture, structured frontends, offline mobile workflows, and operational data systems.
+As a founding engineer, I’ve taken products from zero to production at Synapse Studio. My work centers on designing systems, spanning backend architecture, structured frontends, offline mobile workflows, and operational data systems.
 
 I also have a background in machine learning research, particularly large-scale training efficiency, which continues to influence how I think about production systems.
 
