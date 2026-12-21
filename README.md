@@ -1,6 +1,6 @@
 # Nika Gedenidze
 
-Founding engineer and CTO at [Wox](https://wox.ge). I built the software restaurants in Tbilisi use to take orders, run the kitchen, track stock and buy from suppliers.
+Founding engineer and Product lead at [Wox](https://wox.ge). I built the software restaurants in Tbilisi use to take orders, run the kitchen, track stock and buy from suppliers.
 
 - **POS**: the till and kitchen screens, built in Electron with a local SQLite copy, so a venue keeps selling when the internet drops.
 - **Backend**: a multi-tenant .NET 8 and PostgreSQL API, with live order updates over SignalR and background jobs in Hangfire.
